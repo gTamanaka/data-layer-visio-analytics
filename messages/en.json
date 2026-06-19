@@ -1,0 +1,6 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "hello_world": "Hello world",
+  "home_title": "Welcome to the template",
+  "home_description": "This is a sample page showing Paraglide translations. Change the host language (the html lang attribute) to see the content update."
+}

@@ -1,0 +1,11 @@
+{
+  "locked_at": "2026-05-18T14:19:07Z",
+  "skills": {
+    "webcomponent-setup": {
+      "version": "1.0.0",
+      "registry": "ai_registry",
+      "hash": "d666906840ba",
+      "installed_at": "2026-05-18T14:19:07Z"
+    }
+  }
+}

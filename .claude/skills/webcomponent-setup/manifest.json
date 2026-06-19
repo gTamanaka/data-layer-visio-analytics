@@ -1,0 +1,6 @@
+{
+  "name": "webcomponent-setup",
+  "version": "1.0.0",
+  "description": "Audit and fix a React + TanStack project for Shadow DOM web component deployment",
+  "type": "skill"
+}

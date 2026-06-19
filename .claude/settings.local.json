@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C c:/sfLabsGitHub/arch-web-component-template show bbb679a^:src/tracking/useVisioTracking.ts)",
+      "Bash(git -C c:/sfLabsGitHub/arch-web-component-template show bbb679a^:src/tracking/visioTracking.ts)"
+    ]
+  }
+}

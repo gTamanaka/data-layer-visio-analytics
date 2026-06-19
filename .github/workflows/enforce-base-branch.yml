@@ -1,0 +1,22 @@
+name: Enforce base branch
+
+on:
+  pull_request_target:
+    branches: [main]
+    types: [opened, reopened, edited, synchronize]
+
+permissions:
+  contents: read
+
+jobs:
+  check-source-branch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Require head branch to be rc
+        env:
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+        run: |
+          if [ "$HEAD_REF" != "rc" ]; then
+            echo "::error::PRs to main must come from rc (got: $HEAD_REF). Open the PR against rc instead."
+            exit 1
+          fi

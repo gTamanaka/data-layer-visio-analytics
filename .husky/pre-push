@@ -1,0 +1,8 @@
+pnpm exec biome ci || exit 1
+
+if grep -q '"name": "template-wc"' package.json; then
+  echo '⏭  knip skipped (template repo)'
+else
+  pnpm run knip:production || exit 1
+fi
+pnpm run test:coverage && pnpm run build

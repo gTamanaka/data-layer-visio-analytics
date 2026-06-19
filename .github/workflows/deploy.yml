@@ -1,0 +1,19 @@
+name: Deploy
+
+on:
+  push:
+    branches: 
+      - main
+      - rc
+
+jobs:
+  build-and-push:
+    uses: Visio-ai/workflows/.github/workflows/vite_build-and-push.yml@main
+    secrets:
+      VISIO_SSH_KEY: ${{secrets.VISIO_SSH_KEY}}
+      HARBOR_USER: ${{secrets.HARBOR_USER}}
+      HARBOR_PASSWORD: ${{secrets.HARBOR_PASSWORD}}
+      DISCORD_RC: ${{secrets.DISCORD_RC}}
+      DISCORD_PROD: ${{secrets.DISCORD_PROD}}
+      DISCORD_STAGING: ${{secrets.DISCORD_STAGING}}
+      PACKAGE_TOKEN: ${{secrets.PACKAGE_TOKEN}}

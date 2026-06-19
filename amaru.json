@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "registries": {
+    "ai_registry": {
+      "url": "github:Visio-ai/ai_registry",
+      "auth": "github"
+    }
+  },
+  "skills": {
+    "webcomponent-setup": "^1.0.0"
+  }
+}
